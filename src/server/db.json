@@ -1,0 +1,70 @@
+{
+    "catagoty":[
+        {
+            "id":"1",
+            "iconimg":"../image/Background (11).png",
+            "name":"Gaming",
+            "about":"High refresh rates & GPU power",
+            "img":"../image/Image+Background.png"
+        },
+        {
+            "id":"2",
+            "iconimg":"../image/Background (3).png",
+            "name":"Business",
+            "about":"Security & all-day battery",
+            "img":"../image/Image+Background (1).png"
+        },
+        {
+            "id":"3",
+            "iconimg":"../image/Background (4).png",
+            "name":"Student",
+            "about":"Lightweight & affordable",
+            "img":"../image/Image+Background (2).png"
+        },
+        {
+            "id":"4",
+            "iconimg":"../image/Background (5).png",
+            "name":"Ultrabooks",
+            "about":"Premium design & performance",
+            "img":"../image/Image+Background (3).png"
+        }
+    ],
+    "product":[
+        {
+            "id":"1",
+            "name":"Ultrabook Pro 14",
+            "nameC":"Gaming",
+            "about":"Premium design & performance",
+            "price":"$3,499.00",
+            "img":"../image/Image (7).png",
+            "akzia":"$3,799.00"
+        },
+        {
+            "id":"2",
+            "name":"Gaming Beast X",
+            "nameC":"Business",
+            "about":"Premium design & performance",
+            "price":"$2,199.00",
+            "img":"../image/Image (8).png",
+            "akzia":"$2,799.00"
+        },
+        {
+            "id":"3",
+            "name":"Business Elite 13",
+            "nameC":"Ultrabooks",
+            "about":"Premium design & performance",
+            "price":"$3,899.00",
+            "img":"../image/Image (9).png",
+            "akzia":"$3,999.00"
+        },
+        {
+            "id":"4",
+            "name":"Student Air",
+            "nameC":"Student",
+            "about":"Premium design & performance",
+            "price":"$1,299.00",
+            "img":"../image/Image (10).png",
+            "akzia":"$2,799.00"
+        }
+    ]
+}
